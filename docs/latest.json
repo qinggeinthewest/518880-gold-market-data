@@ -1,6 +1,6 @@
 {
   "instrument": "SSE:518880",
-  "snapshot_published_utc": "2026-12-10T06:30:12.403Z",
+  "snapshot_published_utc": "2026-12-10T06:35:12.355Z",
   "quote_age_minutes_at_publish": 0.02,
   "quote": {
     "source": "新浪财经",
@@ -11,10 +11,10 @@
     "open_yuan": 7.71,
     "high_yuan": 7.754,
     "low_yuan": 7.656,
-    "volume_hands": 6335115.9,
-    "turnover_yuan": 4880212337,
-    "exchange_time_ms": 1796884211000,
-    "exchange_time_beijing": "2026-12-10 14:30:11",
+    "volume_hands": 6411585.9,
+    "turnover_yuan": 4939075485,
+    "exchange_time_ms": 1796884511000,
+    "exchange_time_beijing": "2026-12-10 14:35:11",
     "change_percent": 0.601
   },
   "quote_crosscheck": [
@@ -27,26 +27,26 @@
       "open_yuan": 7.71,
       "high_yuan": 7.754,
       "low_yuan": 7.656,
-      "volume_hands": 6335115.9,
-      "turnover_yuan": 4880212337,
-      "exchange_time_ms": 1796884211000,
-      "exchange_time_beijing": "2026-12-10 14:30:11",
+      "volume_hands": 6411585.9,
+      "turnover_yuan": 4939075485,
+      "exchange_time_ms": 1796884511000,
+      "exchange_time_beijing": "2026-12-10 14:35:11",
       "change_percent": 0.601
     },
     {
       "source": "腾讯财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.701,
+      "price_yuan": 7.7,
       "previous_close_yuan": 7.655,
       "open_yuan": 7.71,
       "high_yuan": 7.754,
       "low_yuan": 7.656,
-      "volume_hands": 6335001,
-      "turnover_yuan": 4880120000,
-      "exchange_time_ms": 1796884208000,
-      "exchange_time_beijing": "2026-12-10 14:30:08",
-      "change_percent": 0.601
+      "volume_hands": 6411486,
+      "turnover_yuan": 4939000000,
+      "exchange_time_ms": 1796884508000,
+      "exchange_time_beijing": "2026-12-10 14:35:08",
+      "change_percent": 0.588
     }
   ],
   "history": {
