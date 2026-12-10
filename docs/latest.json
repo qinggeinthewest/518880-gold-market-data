@@ -1,7 +1,7 @@
 {
   "instrument": "SSE:518880",
-  "snapshot_published_utc": "2026-12-10T05:05:12.576Z",
-  "quote_age_minutes_at_publish": 0.03,
+  "snapshot_published_utc": "2026-12-10T05:10:12.345Z",
+  "quote_age_minutes_at_publish": 0.02,
   "quote": {
     "source": "腾讯财经",
     "symbol": "518880",
@@ -9,12 +9,12 @@
     "price_yuan": 7.74,
     "previous_close_yuan": 7.655,
     "open_yuan": 7.71,
-    "high_yuan": 7.741,
+    "high_yuan": 7.749,
     "low_yuan": 7.656,
-    "volume_hands": 4116433,
-    "turnover_yuan": 3167620000,
-    "exchange_time_ms": 1796879111000,
-    "exchange_time_beijing": "2026-12-10 13:05:11",
+    "volume_hands": 4265192,
+    "turnover_yuan": 3282800000,
+    "exchange_time_ms": 1796879411000,
+    "exchange_time_beijing": "2026-12-10 13:10:11",
     "change_percent": 1.11
   },
   "quote_crosscheck": [
@@ -25,28 +25,28 @@
       "price_yuan": 7.74,
       "previous_close_yuan": 7.655,
       "open_yuan": 7.71,
-      "high_yuan": 7.741,
+      "high_yuan": 7.749,
       "low_yuan": 7.656,
-      "volume_hands": 4116433,
-      "turnover_yuan": 3167620000,
-      "exchange_time_ms": 1796879111000,
-      "exchange_time_beijing": "2026-12-10 13:05:11",
+      "volume_hands": 4265192,
+      "turnover_yuan": 3282800000,
+      "exchange_time_ms": 1796879411000,
+      "exchange_time_beijing": "2026-12-10 13:10:11",
       "change_percent": 1.11
     },
     {
       "source": "新浪财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.739,
+      "price_yuan": 7.74,
       "previous_close_yuan": 7.655,
       "open_yuan": 7.71,
-      "high_yuan": 7.741,
+      "high_yuan": 7.749,
       "low_yuan": 7.656,
-      "volume_hands": 4116115,
-      "turnover_yuan": 3167377911,
-      "exchange_time_ms": 1796879108000,
-      "exchange_time_beijing": "2026-12-10 13:05:08",
-      "change_percent": 1.097
+      "volume_hands": 4265192,
+      "turnover_yuan": 3282800751,
+      "exchange_time_ms": 1796879411000,
+      "exchange_time_beijing": "2026-12-10 13:10:11",
+      "change_percent": 1.11
     }
   ],
   "history": {
