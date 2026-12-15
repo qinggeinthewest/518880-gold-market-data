@@ -1,52 +1,52 @@
 {
   "instrument": "SSE:518880",
-  "snapshot_published_utc": "2026-12-15T02:20:12.544Z",
-  "quote_age_minutes_at_publish": 0.03,
+  "snapshot_published_utc": "2026-12-15T02:25:12.402Z",
+  "quote_age_minutes_at_publish": 0.02,
   "quote": {
     "source": "腾讯财经",
     "symbol": "518880",
     "name": "黄金ETF华安",
-    "price_yuan": 7.514,
+    "price_yuan": 7.52,
     "previous_close_yuan": 7.574,
     "open_yuan": 7.513,
     "high_yuan": 7.52,
     "low_yuan": 7.499,
-    "volume_hands": 873586,
-    "turnover_yuan": 655980000,
-    "exchange_time_ms": 1797301211000,
-    "exchange_time_beijing": "2026-12-15 10:20:11",
-    "change_percent": -0.792
+    "volume_hands": 935287,
+    "turnover_yuan": 702360000,
+    "exchange_time_ms": 1797301511000,
+    "exchange_time_beijing": "2026-12-15 10:25:11",
+    "change_percent": -0.713
   },
   "quote_crosscheck": [
     {
       "source": "腾讯财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.514,
+      "price_yuan": 7.52,
       "previous_close_yuan": 7.574,
       "open_yuan": 7.513,
       "high_yuan": 7.52,
       "low_yuan": 7.499,
-      "volume_hands": 873586,
-      "turnover_yuan": 655980000,
-      "exchange_time_ms": 1797301211000,
-      "exchange_time_beijing": "2026-12-15 10:20:11",
-      "change_percent": -0.792
+      "volume_hands": 935287,
+      "turnover_yuan": 702360000,
+      "exchange_time_ms": 1797301511000,
+      "exchange_time_beijing": "2026-12-15 10:25:11",
+      "change_percent": -0.713
     },
     {
       "source": "新浪财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.514,
+      "price_yuan": 7.52,
       "previous_close_yuan": 7.574,
       "open_yuan": 7.513,
       "high_yuan": 7.52,
       "low_yuan": 7.499,
-      "volume_hands": 873586,
-      "turnover_yuan": 655982994,
-      "exchange_time_ms": 1797301211000,
-      "exchange_time_beijing": "2026-12-15 10:20:11",
-      "change_percent": -0.792
+      "volume_hands": 935287,
+      "turnover_yuan": 702358637,
+      "exchange_time_ms": 1797301511000,
+      "exchange_time_beijing": "2026-12-15 10:25:11",
+      "change_percent": -0.713
     }
   ],
   "history": {
