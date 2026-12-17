@@ -1,52 +1,52 @@
 {
   "instrument": "SSE:518880",
-  "snapshot_published_utc": "2026-12-17T05:10:12.371Z",
+  "snapshot_published_utc": "2026-12-17T05:15:12.385Z",
   "quote_age_minutes_at_publish": 0.06,
   "quote": {
     "source": "腾讯财经",
     "symbol": "518880",
     "name": "黄金ETF华安",
-    "price_yuan": 7.552,
+    "price_yuan": 7.55,
     "previous_close_yuan": 7.546,
     "open_yuan": 7.526,
     "high_yuan": 7.558,
     "low_yuan": 7.52,
-    "volume_hands": 2387501,
-    "turnover_yuan": 1800600000,
-    "exchange_time_ms": 1797484209000,
-    "exchange_time_beijing": "2026-12-17 13:10:09",
-    "change_percent": 0.08
+    "volume_hands": 2424244,
+    "turnover_yuan": 1828340000,
+    "exchange_time_ms": 1797484509000,
+    "exchange_time_beijing": "2026-12-17 13:15:09",
+    "change_percent": 0.053
   },
   "quote_crosscheck": [
     {
       "source": "腾讯财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.552,
+      "price_yuan": 7.55,
       "previous_close_yuan": 7.546,
       "open_yuan": 7.526,
       "high_yuan": 7.558,
       "low_yuan": 7.52,
-      "volume_hands": 2387501,
-      "turnover_yuan": 1800600000,
-      "exchange_time_ms": 1797484209000,
-      "exchange_time_beijing": "2026-12-17 13:10:09",
-      "change_percent": 0.08
+      "volume_hands": 2424244,
+      "turnover_yuan": 1828340000,
+      "exchange_time_ms": 1797484509000,
+      "exchange_time_beijing": "2026-12-17 13:15:09",
+      "change_percent": 0.053
     },
     {
       "source": "新浪财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.552,
+      "price_yuan": 7.55,
       "previous_close_yuan": 7.546,
       "open_yuan": 7.526,
       "high_yuan": 7.558,
       "low_yuan": 7.52,
-      "volume_hands": 2387501.2,
-      "turnover_yuan": 1800600180,
-      "exchange_time_ms": 1797484209000,
-      "exchange_time_beijing": "2026-12-17 13:10:09",
-      "change_percent": 0.08
+      "volume_hands": 2424244.2,
+      "turnover_yuan": 1828338449,
+      "exchange_time_ms": 1797484509000,
+      "exchange_time_beijing": "2026-12-17 13:15:09",
+      "change_percent": 0.053
     }
   ],
   "history": {
