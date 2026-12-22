@@ -1,37 +1,37 @@
 {
   "instrument": "SSE:518880",
-  "snapshot_published_utc": "2026-12-22T02:05:12.351Z",
-  "quote_age_minutes_at_publish": 0.06,
+  "snapshot_published_utc": "2026-12-22T02:10:12.509Z",
+  "quote_age_minutes_at_publish": 0.01,
   "quote": {
     "source": "腾讯财经",
     "symbol": "518880",
     "name": "黄金ETF华安",
-    "price_yuan": 7.419,
+    "price_yuan": 7.418,
     "previous_close_yuan": 7.493,
     "open_yuan": 7.407,
     "high_yuan": 7.431,
     "low_yuan": 7.4,
-    "volume_hands": 895685,
-    "turnover_yuan": 664270000,
-    "exchange_time_ms": 1797905109000,
-    "exchange_time_beijing": "2026-12-22 10:05:09",
-    "change_percent": -0.988
+    "volume_hands": 952621,
+    "turnover_yuan": 706510000,
+    "exchange_time_ms": 1797905412000,
+    "exchange_time_beijing": "2026-12-22 10:10:12",
+    "change_percent": -1.001
   },
   "quote_crosscheck": [
     {
       "source": "腾讯财经",
       "symbol": "518880",
       "name": "黄金ETF华安",
-      "price_yuan": 7.419,
+      "price_yuan": 7.418,
       "previous_close_yuan": 7.493,
       "open_yuan": 7.407,
       "high_yuan": 7.431,
       "low_yuan": 7.4,
-      "volume_hands": 895685,
-      "turnover_yuan": 664270000,
-      "exchange_time_ms": 1797905109000,
-      "exchange_time_beijing": "2026-12-22 10:05:09",
-      "change_percent": -0.988
+      "volume_hands": 952621,
+      "turnover_yuan": 706510000,
+      "exchange_time_ms": 1797905412000,
+      "exchange_time_beijing": "2026-12-22 10:10:12",
+      "change_percent": -1.001
     },
     {
       "source": "新浪财经",
@@ -42,10 +42,10 @@
       "open_yuan": 7.407,
       "high_yuan": 7.431,
       "low_yuan": 7.4,
-      "volume_hands": 895685.36,
-      "turnover_yuan": 664269708,
-      "exchange_time_ms": 1797905109000,
-      "exchange_time_beijing": "2026-12-22 10:05:09",
+      "volume_hands": 952560.36,
+      "turnover_yuan": 706464298,
+      "exchange_time_ms": 1797905409000,
+      "exchange_time_beijing": "2026-12-22 10:10:09",
       "change_percent": -0.988
     }
   ],
