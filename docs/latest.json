@@ -1,6 +1,6 @@
 {
   "instrument": "SSE:518880",
-  "snapshot_published_utc": "2026-12-23T06:40:12.318Z",
+  "snapshot_published_utc": "2026-12-23T06:45:12.445Z",
   "quote_age_minutes_at_publish": 0.04,
   "quote": {
     "source": "腾讯财经",
@@ -11,10 +11,10 @@
     "open_yuan": 7.388,
     "high_yuan": 7.411,
     "low_yuan": 7.36,
-    "volume_hands": 3414834,
-    "turnover_yuan": 2521630000,
-    "exchange_time_ms": 1798008010000,
-    "exchange_time_beijing": "2026-12-23 14:40:10",
+    "volume_hands": 3484300,
+    "turnover_yuan": 2572870000,
+    "exchange_time_ms": 1798008310000,
+    "exchange_time_beijing": "2026-12-23 14:45:10",
     "change_percent": -0.027
   },
   "quote_crosscheck": [
@@ -27,10 +27,10 @@
       "open_yuan": 7.388,
       "high_yuan": 7.411,
       "low_yuan": 7.36,
-      "volume_hands": 3414834,
-      "turnover_yuan": 2521630000,
-      "exchange_time_ms": 1798008010000,
-      "exchange_time_beijing": "2026-12-23 14:40:10",
+      "volume_hands": 3484300,
+      "turnover_yuan": 2572870000,
+      "exchange_time_ms": 1798008310000,
+      "exchange_time_beijing": "2026-12-23 14:45:10",
       "change_percent": -0.027
     },
     {
@@ -42,10 +42,10 @@
       "open_yuan": 7.388,
       "high_yuan": 7.411,
       "low_yuan": 7.36,
-      "volume_hands": 3414834,
-      "turnover_yuan": 2521625265,
-      "exchange_time_ms": 1798008010000,
-      "exchange_time_beijing": "2026-12-23 14:40:10",
+      "volume_hands": 3484300,
+      "turnover_yuan": 2572870843,
+      "exchange_time_ms": 1798008310000,
+      "exchange_time_beijing": "2026-12-23 14:45:10",
       "change_percent": -0.027
     }
   ],
